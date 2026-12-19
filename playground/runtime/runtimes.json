@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "version": "0.2.0",
+  "fingerprint": "48dafc05d0ced1a9",
+  "targets": {
+    "linux-x64": {
+      "runtime": {
+        "path": "linux-x64/puy-runtime.zst",
+        "length": 4143197,
+        "sha256": "8e8727ef32f81db10b2fce8aae8749d997ff5ba4582b025d5f4f0f3ed99b112c",
+        "unpackedLength": 8939072,
+        "unpackedSha256": "8fe4338e6e935581e9fbee403f0e9f86f06383b482c378435d5fc1319d85ca92"
+      },
+      "stub": {
+        "path": "linux-x64/puy-stub.zst",
+        "length": 294652,
+        "sha256": "2c347057c22f9f7b12250f4194462d2d81f738796de5a330d16178b106e0ef99",
+        "unpackedLength": 578272,
+        "unpackedSha256": "38ea71e2cb53a81cfcb3bb1c4f8195f2e180d8c45b8a2ab8dc647645a337da36"
+      }
+    },
+    "linux-arm64": {
+      "runtime": {
+        "path": "linux-arm64/puy-runtime.zst",
+        "length": 3875052,
+        "sha256": "427848e75698dc8272374f71a1e76e4b87a64f5e23e5495659fd38dad07e5992",
+        "unpackedLength": 7755624,
+        "unpackedSha256": "d38e8f9771f8d9367c742e02580618d394c2acc5b7e980ac03e365741fabe1aa"
+      },
+      "stub": {
+        "path": "linux-arm64/puy-stub.zst",
+        "length": 274315,
+        "sha256": "045d2d23e5465b61f15e8c4f928b33d30bd3807fd9c9dee99982ec2364f0a033",
+        "unpackedLength": 528544,
+        "unpackedSha256": "85313a5254c1c8093309904428327c4d1af11497aff8a315867dc1476561a706"
+      }
+    },
+    "macos-x64": {
+      "runtime": {
+        "path": "macos-x64/puy-runtime.zst",
+        "length": 4014224,
+        "sha256": "e266bb3ee2258b621148a9fde005c1698330708d4bed93aa72091247518583c7",
+        "unpackedLength": 8289728,
+        "unpackedSha256": "6b5439645f82e52b6a41c687890855441b01c57d6dce2d57604e2717f42c5509"
+      },
+      "stub": {
+        "path": "macos-x64/puy-stub.zst",
+        "length": 231619,
+        "sha256": "f86d200066596199ad9dde61f090286382ae08c0cdf67056b5cee4307dc75721",
+        "unpackedLength": 473408,
+        "unpackedSha256": "0d523b5b9e2641c1c0607ac3104cb7b3e6b324ca9cbc4814903fc7629039566a"
+      }
+    },
+    "macos-arm64": {
+      "runtime": {
+        "path": "macos-arm64/puy-runtime.zst",
+        "length": 3544177,
+        "sha256": "bedbaeabbb6d79dc9d54ef15db0bda3f08264c07d1ff389b767ffd169835d588",
+        "unpackedLength": 7368736,
+        "unpackedSha256": "586bbe6082ec54d499338ee2e16866875d9c8fed004257f2b9a5b64e8822c38f"
+      },
+      "stub": {
+        "path": "macos-arm64/puy-stub.zst",
+        "length": 208427,
+        "sha256": "ec2f13420ccdeb5c0138ed424b2ffb334bf735c1e4a35e2a32d22b75d079bb2c",
+        "unpackedLength": 452752,
+        "unpackedSha256": "8e208f0387eebf290547d7667bcaad968ae600ec5e9cd294a6974a253c716a4e"
+      }
+    },
+    "windows-x64": {
+      "runtime": {
+        "path": "windows-x64/puy-runtime.zst",
+        "length": 3937592,
+        "sha256": "a3fb918a8689a684a9ce66f9535d5e70dc8fda9c056a72e0f382a859a98a13f2",
+        "unpackedLength": 8204800,
+        "unpackedSha256": "8814e12e8e988dd56954bc503299ac955a421cd799d646e5c447d697cf99ce41"
+      },
+      "stub": {
+        "path": "windows-x64/puy-stub.zst",
+        "length": 186809,
+        "sha256": "62b859cd9fe733dd399f8a436c3afde51378a8003619cab8cdda02d538214377",
+        "unpackedLength": 356352,
+        "unpackedSha256": "f59063a3a02edcfb71818b3c0a5da12c5288a004d13b970e7a518e6ab83c87cb"
+      }
+    },
+    "windows-arm64": {
+      "runtime": {
+        "path": "windows-arm64/puy-runtime.zst",
+        "length": 3549521,
+        "sha256": "d6a75a8b1daabf8ff74b58cf75cf6b3eaf030a876d7791f6b625789be0c0f51e",
+        "unpackedLength": 6917632,
+        "unpackedSha256": "1444b6fe134148b4115dab1acd6aa57ca2bb394b5aa344aface0bf6fa4dc9608"
+      },
+      "stub": {
+        "path": "windows-arm64/puy-stub.zst",
+        "length": 166346,
+        "sha256": "e193847e4bdaa6a930101d010ba05b20668b65456a21227d5dca3d633a8952d4",
+        "unpackedLength": 314880,
+        "unpackedSha256": "d2184fe6306f7feb6cdc9adcd8790d8acaa9f3b676a3fd61ae86cd9db7e87aa4"
+      }
+    }
+  }
+}
