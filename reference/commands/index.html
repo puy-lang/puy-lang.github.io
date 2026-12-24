@@ -68,7 +68,7 @@
 <tbody>
 <tr>
 <td><code dir="auto">puy run &lt;file|-&gt;</code></td>
-<td>Compile and run a program. <code dir="auto">puy &lt;file&gt;</code> is the same, and <code dir="auto">-</code> reads the source from stdin</td>
+<td>Compile and run a program. <code dir="auto">puy &lt;file&gt;</code> is the same, and <code dir="auto">-</code> reads the source from stdin. <code dir="auto">--profile</code> reports the time of each function and where tasks waited, and <code dir="auto">--variable-dump</code> adds the values of variables to reports of unhandled exceptions</td>
 </tr>
 <tr>
 <td><code dir="auto">puy -e '&lt;statements&gt;'</code></td>
@@ -92,15 +92,23 @@
 </tr>
 <tr>
 <td><code dir="auto">puy test [paths...]</code></td>
-<td>Run the tests of the package, or the test files given. <code dir="auto">--filter</code>, <code dir="auto">--junit</code>, <code dir="auto">--update</code> and more</td>
+<td>Run the tests of the package, or the test files given. <code dir="auto">--filter</code>, <code dir="auto">--junit</code>, <code dir="auto">--update</code>, <code dir="auto">--coverage</code>, <code dir="auto">--profile</code>, <code dir="auto">--variable-dump</code> and more</td>
 </tr>
 <tr>
 <td><code dir="auto">puy bench [paths...]</code></td>
-<td>Run the benchmarks marked with <code dir="auto">[Benchmark]</code> in a release build. <code dir="auto">--filter</code>, <code dir="auto">--count</code>, <code dir="auto">--compare</code> and more</td>
+<td>Run the benchmarks marked with <code dir="auto">[Benchmark]</code> in a release build. <code dir="auto">--filter</code>, <code dir="auto">--count</code>, <code dir="auto">--compare</code>, <code dir="auto">--profile</code> and more</td>
 </tr>
 <tr>
 <td><code dir="auto">puy serve [directory]</code></td>
 <td>Serve a directory over HTTP or HTTPS for development (<code dir="auto">127.0.0.1:8000</code> by default). <code dir="auto">--port</code>, <code dir="auto">--bind</code>, <code dir="auto">--no-listing</code>, <code dir="auto">--serve-index-for-missing</code>, <code dir="auto">--tls-cert</code> / <code dir="auto">--tls-key</code></td>
+</tr>
+<tr>
+<td><code dir="auto">puy doc &lt;name&gt;</code></td>
+<td>Show the declarations and documentation comments of a unit, a type, a routine or a member (<code dir="auto">puy doc TStringList.Add</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">puy api-dump</code></td>
+<td>Write the declarations and documentation comments of every unit of the package as Markdown</td>
 </tr>
 <tr>
 <td><code dir="auto">puy i18n extract|update|init|check</code></td>
@@ -175,6 +183,10 @@
 <tr>
 <td><code dir="auto">puy extensions</code></td>
 <td>List the extension units of this <code dir="auto">puy</code></td>
+</tr>
+<tr>
+<td><code dir="auto">puy extensions pack</code></td>
+<td>Make the package (<code dir="auto">.puyext</code>) of a prebuilt extension from a shared library. It needs a <code dir="auto">puy</code> built from source or by Cargo on glibc-based Linux, and programs that use a prebuilt extension cannot run yet</td>
 </tr>
 <tr>
 <td><code dir="auto">puy explain &lt;code&gt;</code></td>

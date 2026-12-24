@@ -1,102 +1,102 @@
 {
   "format": 1,
-  "version": "0.2.0",
-  "fingerprint": "48dafc05d0ced1a9",
+  "version": "0.3.0",
+  "fingerprint": "6f5c786caf24f420",
   "targets": {
     "linux-x64": {
       "runtime": {
         "path": "linux-x64/puy-runtime.zst",
-        "length": 4143197,
-        "sha256": "8e8727ef32f81db10b2fce8aae8749d997ff5ba4582b025d5f4f0f3ed99b112c",
-        "unpackedLength": 8939072,
-        "unpackedSha256": "8fe4338e6e935581e9fbee403f0e9f86f06383b482c378435d5fc1319d85ca92"
+        "length": 4260337,
+        "sha256": "40b9200c8b39653be3a54b5513e86988d63919c90e411a8e75cdf29a41e65c4f",
+        "unpackedLength": 9221824,
+        "unpackedSha256": "3433d4459e2cfb7eb76c890fb5e9f73664843c0a4583d0eee26611d170f46146"
       },
       "stub": {
         "path": "linux-x64/puy-stub.zst",
-        "length": 294652,
-        "sha256": "2c347057c22f9f7b12250f4194462d2d81f738796de5a330d16178b106e0ef99",
+        "length": 294650,
+        "sha256": "44d735ba0886a6ee0f556dbb6c4f18bf42f9ede89a7c82c609583cb3fdf12631",
         "unpackedLength": 578272,
-        "unpackedSha256": "38ea71e2cb53a81cfcb3bb1c4f8195f2e180d8c45b8a2ab8dc647645a337da36"
+        "unpackedSha256": "9e57ce3ea5c9131d0629d2657b0502968aa8b7177d4c55a2a940d5639cc96137"
       }
     },
     "linux-arm64": {
       "runtime": {
         "path": "linux-arm64/puy-runtime.zst",
-        "length": 3875052,
-        "sha256": "427848e75698dc8272374f71a1e76e4b87a64f5e23e5495659fd38dad07e5992",
-        "unpackedLength": 7755624,
-        "unpackedSha256": "d38e8f9771f8d9367c742e02580618d394c2acc5b7e980ac03e365741fabe1aa"
+        "length": 3983717,
+        "sha256": "da91377b51856b0912ec4e7d021bc549f7ebcd9b810f8850a8a704e49e536b77",
+        "unpackedLength": 8017768,
+        "unpackedSha256": "6f602d641542e14911aa343841c3db3d10746509e4266c31d9013b6831c89cb8"
       },
       "stub": {
         "path": "linux-arm64/puy-stub.zst",
-        "length": 274315,
-        "sha256": "045d2d23e5465b61f15e8c4f928b33d30bd3807fd9c9dee99982ec2364f0a033",
+        "length": 274307,
+        "sha256": "1138128614d8db0bbe7a1f664386eb19636625ae3ab223464b8667916d4abe62",
         "unpackedLength": 528544,
-        "unpackedSha256": "85313a5254c1c8093309904428327c4d1af11497aff8a315867dc1476561a706"
+        "unpackedSha256": "1de0cf99a35427ff22fa8818063d3ae6e8c983b953b337c3b73db30907fe61ba"
       }
     },
     "macos-x64": {
       "runtime": {
         "path": "macos-x64/puy-runtime.zst",
-        "length": 4014224,
-        "sha256": "e266bb3ee2258b621148a9fde005c1698330708d4bed93aa72091247518583c7",
-        "unpackedLength": 8289728,
-        "unpackedSha256": "6b5439645f82e52b6a41c687890855441b01c57d6dce2d57604e2717f42c5509"
+        "length": 4134032,
+        "sha256": "4f5eaf128774d8561f22ad934b485f35a1951d4db905f49d3a94598bdaa375ca",
+        "unpackedLength": 8558400,
+        "unpackedSha256": "97e56484d34b9252eb810ae6914c50f3e0b78ff4b827f49920cd4152a8ed2d7e"
       },
       "stub": {
         "path": "macos-x64/puy-stub.zst",
-        "length": 231619,
-        "sha256": "f86d200066596199ad9dde61f090286382ae08c0cdf67056b5cee4307dc75721",
+        "length": 231656,
+        "sha256": "b45aacf0308c67429a340f2fa9848b4cafee4d78042167a1575ee838cdbca54a",
         "unpackedLength": 473408,
-        "unpackedSha256": "0d523b5b9e2641c1c0607ac3104cb7b3e6b324ca9cbc4814903fc7629039566a"
+        "unpackedSha256": "5434b7c87f8ef273d31e6f1b72ae02e92784998734b6fb7c22c55341e02cf39a"
       }
     },
     "macos-arm64": {
       "runtime": {
         "path": "macos-arm64/puy-runtime.zst",
-        "length": 3544177,
-        "sha256": "bedbaeabbb6d79dc9d54ef15db0bda3f08264c07d1ff389b767ffd169835d588",
-        "unpackedLength": 7368736,
-        "unpackedSha256": "586bbe6082ec54d499338ee2e16866875d9c8fed004257f2b9a5b64e8822c38f"
+        "length": 3651846,
+        "sha256": "990f22708fa328f1eaee69d81fd556164109b874d448af48105cffcf7fc51c9c",
+        "unpackedLength": 7600272,
+        "unpackedSha256": "6c4b79e7f18201d00973f0477cfb1e16fbf37bbe6248f19a2bf026317251af47"
       },
       "stub": {
         "path": "macos-arm64/puy-stub.zst",
-        "length": 208427,
-        "sha256": "ec2f13420ccdeb5c0138ed424b2ffb334bf735c1e4a35e2a32d22b75d079bb2c",
+        "length": 208401,
+        "sha256": "47edff532154638d179b9eeb969db40c3b2ecb7e6750ba7b4582fa47a40b4596",
         "unpackedLength": 452752,
-        "unpackedSha256": "8e208f0387eebf290547d7667bcaad968ae600ec5e9cd294a6974a253c716a4e"
+        "unpackedSha256": "ee1fbf4c3a296bedfd8a00b0f373ab0978c7f2ca88e8b3b836a19e1edb1efe27"
       }
     },
     "windows-x64": {
       "runtime": {
         "path": "windows-x64/puy-runtime.zst",
-        "length": 3937592,
-        "sha256": "a3fb918a8689a684a9ce66f9535d5e70dc8fda9c056a72e0f382a859a98a13f2",
-        "unpackedLength": 8204800,
-        "unpackedSha256": "8814e12e8e988dd56954bc503299ac955a421cd799d646e5c447d697cf99ce41"
+        "length": 4055299,
+        "sha256": "c335d2a4385ae509fc4762e48f9bacb3420f8e9c75d35d3ec8fc8886d1bdb3b8",
+        "unpackedLength": 8462848,
+        "unpackedSha256": "8d9e894e912441dd6fd97a6ab3f789d9fb1f11f4ed4147f99fd5ead394ef6cd3"
       },
       "stub": {
         "path": "windows-x64/puy-stub.zst",
-        "length": 186809,
-        "sha256": "62b859cd9fe733dd399f8a436c3afde51378a8003619cab8cdda02d538214377",
+        "length": 186785,
+        "sha256": "560fe85187dc7c264ed969edac8ee4a62609a803907ad59d93dc4c523311d6a8",
         "unpackedLength": 356352,
-        "unpackedSha256": "f59063a3a02edcfb71818b3c0a5da12c5288a004d13b970e7a518e6ab83c87cb"
+        "unpackedSha256": "e306180a18b75c9e8a911d578bca72b94d312bfb7727bcd67e21d9068e0ae530"
       }
     },
     "windows-arm64": {
       "runtime": {
         "path": "windows-arm64/puy-runtime.zst",
-        "length": 3549521,
-        "sha256": "d6a75a8b1daabf8ff74b58cf75cf6b3eaf030a876d7791f6b625789be0c0f51e",
-        "unpackedLength": 6917632,
-        "unpackedSha256": "1444b6fe134148b4115dab1acd6aa57ca2bb394b5aa344aface0bf6fa4dc9608"
+        "length": 3648451,
+        "sha256": "4026f09639eaef6070ac67b8e8eea22ad61ffa5074b324cb3d9fbb17ebf704c0",
+        "unpackedLength": 7121408,
+        "unpackedSha256": "11e32c0e57103b5b5079c1f5f32fbbf66ae2ede172898c4986314f4744d90c68"
       },
       "stub": {
         "path": "windows-arm64/puy-stub.zst",
-        "length": 166346,
-        "sha256": "e193847e4bdaa6a930101d010ba05b20668b65456a21227d5dca3d633a8952d4",
+        "length": 166353,
+        "sha256": "6738c12620c59ef5d5da6635166dbe133cb2ad417630f3e94ac62e55a3342883",
         "unpackedLength": 314880,
-        "unpackedSha256": "d2184fe6306f7feb6cdc9adcd8790d8acaa9f3b676a3fd61ae86cd9db7e87aa4"
+        "unpackedSha256": "e6702d2049198079f12f8b44550b05174fbc3b1eecae3f9418fab50b6ec3c3c0"
       }
     }
   }
